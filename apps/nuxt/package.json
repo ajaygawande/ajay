@@ -1,0 +1,37 @@
+{
+  "name": "nuxt-app",
+  "version": "0.0.0",
+  "scripts": {
+    "test:unit": "vitest --environment jsdom",
+    "prepare": "dotenv -e ../../.env -- nuxi prepare",
+    "dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 dotenv -e ../../.env -- nuxi dev",
+    "build": "dotenv -e ../../.env -- nuxi build",
+    "start": "dotenv -e ../../.env -- node .output/server/index.mjs",
+    "lint": "eslint .",
+    "typecheck": "dotenv -e ../../.env -- nuxi typecheck",
+    "test:e2e": "dotenv -e ../../.env -- playwright test --project=chromium",
+    "test:e2e:ui": "dotenv -e ../../.env -- playwright test --ui"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "1.7.0",
+    "@pinia/nuxt": "0.9.0",
+    "@playwright/test": "1.49.1",
+    "@unocss/nuxt": "0.64.1",
+    "@vitest/ui": "2.0.5",
+    "@vue/test-utils": "2.4.6",
+    "css-preset": "workspace:*",
+    "nuxt": "3.15.1",
+    "pinia": "2.3.0",
+    "pinia-store": "workspace:*",
+    "sass": "1.83.1",
+    "sass-loader": "16.0.4",
+    "tsconfig": "workspace:*",
+    "typescript": "5.7.3",
+    "ui": "workspace:*",
+    "vite": "5.4.11",
+    "vitest": "2.0.5",
+    "vue": "3.5.13",
+    "vue-toastification": "2.0.0-rc.5",
+    "webpack": "5.97.1"
+  }
+}
